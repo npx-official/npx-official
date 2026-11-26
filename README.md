@@ -18,3 +18,63 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6FFFE0&center=true&vCenter=true&width=500&lines=Offensive+Security+Enthusiast;CTF+Player;Bug+Bounty+Hunter;OSCP+In+Progress" alt="Typing SVG" />
 </div>
 
+<br>
+
+> 🦊 Passionate about breaking things to build them better.  
+> 🎯 Currently focused on **OSCP Preparation** & **HTB Machines**  
+> 📚 Learning **Active Directory Pentesting** & **Cloud Security**  
+> 🏆 Certifications: **0** (working on it!)
+
+---
+
+## 🛠️ Tech Arsenal
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-3E8E8E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge"/>
+</p>
+
+---
+
+## 🏆 Featured Work
+
+| Project | Category | Status | Link |
+| :--- | :--- | :--- | :--- |
+| **📚 HTB Writeups** | `ctf` `walkthrough` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Live Site](https://nightpulsex.vercel.app/writeups) |
+| **⚡ NPX Framework** | `automation` `framework` | ![Beta](https://img.shields.io/badge/Status-Beta-yellow) | [Repo](https://github.com/npx-official/npx-framework) |
+| **☁️ CloudScout** | `aws` `security` `auditing` | ![Beta](https://img.shields.io/badge/Status-Beta-yellow) | [Repo](https://github.com/npx-official/cloudscout) |
+| **🎯 Bug Bounty Learning Path** | `learning` `roadmap` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Live Site](https://npx-official.github.io/projects/Bug%20Bounty%20Learning%20Path/) · [Repo](https://github.com/npx-official/Bug-Bounty-Learning-Path) |
+| **⚔️ Arsenal — Red Team Encyclopedia** | `red team` `knowledge base` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Live Site](https://nightpulse-x.vercel.app/#/projects) · [Repo](https://github.com/npx-official/Arsenal-Red-Team-Encyclopedia) |
+| **🛡️ Bug Bounty Hunters Atlas** | `bug bounty` `research` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Live Site](https://npx-official.github.io/projects/Bug%20Bounty%20Hunters%20Atlas/) |
+| **🔧 Custom Exploits** | `exploit` `poc` | ![Planned](https://img.shields.io/badge/Status-Planned-lightgrey) | — |
+| **📖 Security Blog** | `blog` `research` | ![Planned](https://img.shields.io/badge/Status-Planned-lightgrey) | — |
+
+---
+
+## 🌐 Let's Connect
+
+<p align="center">
+  <a href="https://nightpulsex.vercel.app"><img src="https://img.shields.io/badge/🌐-Website-6fffe0?style=for-the-badge"/></a>
+  <a href="https://app.hackthebox.com/users/2207141"><img src="https://img.shields.io/badge/🎯-HackTheBox-9FEF00?style=for-the-badge"/></a>
+  <a href="https://tryhackme.com/p/npx.off"><img src="https://img.shields.io/badge/🛡️-TryHackMe-FF6B35?style=for-the-badge"/></a>
+  <a href="https://github.com/npx-official"><img src="https://img.shields.io/badge/🐙-GitHub-181717?style=for-the-badge"/></a>
+  <a href="https://www.linkedin.com/in/youssef-boubot"><img src="https://img.shields.io/badge/🔗-LinkedIn-0A66C2?style=for-the-badge"/></a>
+  <a href="https://www.reddit.com/user/nightpuls"><img src="https://img.shields.io/badge/🔴-Reddit-FF4500?style=for-the-badge"/></a>
+</p>
+
+---
+
+<div align="center">
+
+⭐️ **Feel free to connect or collaborate!**  
+🚀 **Let's hack the world together!**
+
+</div>
