@@ -23,8 +23,6 @@
 > 🦊 Passionate about breaking things to build them better.  
 > 🎯 Currently focused on **OSCP Preparation** & **HTB Machines**  
 > 📚 Learning **Active Directory Pentesting** & **Cloud Security**  
-> 🏆 Certifications: **0** (working on it!)
-
 ---
 
 ## 🛠️ Tech Arsenal
