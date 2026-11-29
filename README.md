@@ -1,12 +1,11 @@
 # 🌙 N I G H T  P U L S E   X
 
-> *Offensive Security · Security Research · Tooling · Writeups*
+> *Offensive Security · Security Research · Tooling*
 
 <p align="center">
   <a href="https://nightpulsex.vercel.app/"><img src="https://img.shields.io/badge/🌐-Website-6fffe0?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
   <a href="https://app.hackthebox.com/users/2207141"><img src="https://img.shields.io/badge/🎯-HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=white"/></a>
   <a href="https://tryhackme.com/p/nightpulsex"><img src="https://img.shields.io/badge/🛡️-TryHackMe-FF6B35?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
-  <a href="https://github.com/npx-official"><img src="https://img.shields.io/badge/🐙-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/youssef-boubot"><img src="https://img.shields.io/badge/🔗-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
@@ -26,9 +25,9 @@
 > 🛠️ Building small tools and a public knowledge base called **Night Pulse X**.  
 > 📝 I prefer documented proof over noisy scans — if I can't explain the chain, I haven't finished it.
 
-I'm **Youssef**, known online as **npx-official / Night Pulse X**. I started in CTFs and lab machines, then moved toward structured offensive security: enumeration, web and API flaws, privilege escalation, and clean reporting. I like the part of the work where a small observation turns into a full chain — a stale parameter, a readable file, a mis-scoped sudo rule.
+I'm **Youssef**, known online as **Night Pulse X**. I started in CTFs and lab machines, then moved toward structured offensive security: enumeration, web and API flaws, privilege escalation, and clean reporting. I like the part of the work where a small observation turns into a full chain — a stale parameter, a readable file, a mis-scoped sudo rule.
 
-This profile README is my public index: what I'm learning, what I've shipped, and where to find the notes.
+This page is my public index: what I'm learning, what I've shipped, and where to find the notes.
 
 ---
 
@@ -40,18 +39,7 @@ This profile README is my public index: what I'm learning, what I've shipped, an
 | 🧠 | **Active Directory** | Kerberos, AD CS, trust boundaries and lateral movement in labs. |
 | ☁️ | **Cloud security** | Identity, public exposure and misconfiguration review. |
 | 🛠️ | **Tooling** | Python/Bash helpers for repetitive, low-noise tasks. |
-| 📚 | **Night Pulse X** | Platforms, services, arsenal, writeups and project cards. |
-| 🔐 | **Writeups** | Full chains, encrypted at rest, with no secrets in the payload. |
-
----
-
-## 📊 GitHub at a glance
-
-| Public repositories | Followers | Following | Member since |
-| :---: | :---: | :---: | :---: |
-| **8** | **3** | **9** | **Dec 2023** |
-
-> Numbers are a snapshot from the public GitHub profile — they move over time.
+| 📚 | **Night Pulse X** | Platforms, services, arsenal and project cards. |
 
 ---
 
@@ -127,25 +115,21 @@ This profile README is my public index: what I'm learning, what I've shipped, an
 | Project | Category | Status | Link |
 | :--- | :--- | :--- | :--- |
 | **🌐 Night Pulse X** | `site` `knowledge base` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Live Site](https://nightpulsex.vercel.app/) |
-| **📚 HTB Writeups** | `ctf` `walkthrough` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Writeups](https://nightpulsex.vercel.app/writeups) |
-| **⚔️ Arsenal — Red Team Encyclopedia** | `red team` `reference` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/Arsenal-Red-Team-Encyclopedia) |
-| **🎯 Bug Bounty Learning Path** | `learning` `roadmap` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/Bug-Bounty-Learning-Path) |
-| **🔄 Tor IP Changer** | `python` `tor` `cli` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/Tor-IP-Changer) |
-| **📄 Web Security Cheat Sheet** | `reference` `web` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/web-security-cheat-sheet) |
-| **🤖 Claude BugHunter** | `llm` `experiment` | ![Beta](https://img.shields.io/badge/Status-Beta-yellow) | [Repo](https://github.com/npx-official/Claude-BugHunter) |
-| **🏠 Portfolio Pages** | `site` `notes` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Site](https://npx-official.github.io/) · [Repo](https://github.com/npx-official/npx-official.github.io) |
-| **🧪 Open WebUI notes** | `ai` `self-hosted` | ![Study](https://img.shields.io/badge/Status-Study-blue) | [Repo](https://github.com/npx-official/open-webui) |
+| **⚔️ Arsenal — Red Team Encyclopedia** | `red team` `reference` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | — |
+| **🎯 Bug Bounty Learning Path** | `learning` `roadmap` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | — |
+| **🔄 Tor IP Changer** | `python` `tor` `cli` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | — |
+| **📄 Web Security Cheat Sheet** | `reference` `web` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | — |
+| **🤖 Claude BugHunter** | `llm` `experiment` | ![Beta](https://img.shields.io/badge/Status-Beta-yellow) | — |
+| **🧪 Open WebUI notes** | `ai` `self-hosted` | ![Study](https://img.shields.io/badge/Status-Study-blue) | — |
 
-> Every writeup published on Night Pulse X is encrypted in the bundle; the passphrase is supplied by the reader at unlock time. No flag value, token or credential is stored in the payloads.
 
 ---
-
 
 ## 📈 Learning Roadmap
 
 - [x] Linux fundamentals & shell comfort
 - [x] Web application core flaws (SQLi, XSS, auth flows)
-- [x] CTF machines and writeup discipline
+- [x] CTF machines and lab discipline
 - [x] Python automation for lab workflows
 - [x] Public knowledge base (Night Pulse X)
 - [ ] OSCP exam readiness
@@ -162,7 +146,6 @@ This profile README is my public index: what I'm learning, what I've shipped, an
   <a href="https://nightpulsex.vercel.app"><img src="https://img.shields.io/badge/🌐-Website-6fffe0?style=for-the-badge"/></a>
   <a href="https://app.hackthebox.com/users/2207141"><img src="https://img.shields.io/badge/🎯-HackTheBox-9FEF00?style=for-the-badge"/></a>
   <a href="https://tryhackme.com/p/npx.off"><img src="https://img.shields.io/badge/🛡️-TryHackMe-FF6B35?style=for-the-badge"/></a>
-  <a href="https://github.com/npx-official"><img src="https://img.shields.io/badge/🐙-GitHub-181717?style=for-the-badge"/></a>
   <a href="https://www.linkedin.com/in/youssef-boubot"><img src="https://img.shields.io/badge/🔗-LinkedIn-0A66C2?style=for-the-badge"/></a>
   <a href="https://www.reddit.com/user/nightpuls"><img src="https://img.shields.io/badge/🔴-Reddit-FF4500?style=for-the-badge"/></a>
 </p>
