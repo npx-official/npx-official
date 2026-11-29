@@ -140,18 +140,6 @@ This profile README is my public index: what I'm learning, what I've shipped, an
 
 ---
 
-## 🧭 How I Work
-
-1. **Map the surface** — passive notes first, then bounded, read-only probes.
-2. **Follow the signal** — one anomaly at a time; record the exact command and response.
-3. **Validate, don't assume** — a 200 is not a finding until the expected marker appears.
-4. **Chain carefully** — a low-impact primitive becomes interesting when it reaches auth or money.
-5. **Document cleanly** — impact first, redacted evidence, no secrets in the writeup.
-6. **Clean up** — local sessions, raw captures and temporary tokens are removed when done.
-
-> Authorised labs and explicitly scoped programs only. I don't use mass scanning, credential attacks against real users, WAF bypass or another user's data.
-
----
 
 ## 📈 Learning Roadmap
 
