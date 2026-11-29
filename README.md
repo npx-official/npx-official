@@ -115,12 +115,12 @@ This page is my public index: what I'm learning, what I've shipped, and where to
 | Project | Category | Status | Link |
 | :--- | :--- | :--- | :--- |
 | **🌐 Night Pulse X** | `site` `knowledge base` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Live Site](https://nightpulsex.vercel.app/) |
-| **⚔️ Arsenal — Red Team Encyclopedia** | `red team` `reference` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | — |
-| **🎯 Bug Bounty Learning Path** | `learning` `roadmap` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | — |
-| **🔄 Tor IP Changer** | `python` `tor` `cli` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | — |
-| **📄 Web Security Cheat Sheet** | `reference` `web` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | — |
-| **🤖 Claude BugHunter** | `llm` `experiment` | ![Beta](https://img.shields.io/badge/Status-Beta-yellow) | — |
-| **🧪 Open WebUI notes** | `ai` `self-hosted` | ![Study](https://img.shields.io/badge/Status-Study-blue) | — |
+| **⚔️ Arsenal — Red Team Encyclopedia** | `red team` `reference` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/Arsenal-Red-Team-Encyclopedia) |
+| **🎯 Bug Bounty Learning Path** | `learning` `roadmap` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/Bug-Bounty-Learning-Path) |
+| **🔄 Tor IP Changer** | `python` `tor` `cli` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/Tor-IP-Changer) |
+| **📄 Web Security Cheat Sheet** | `reference` `web` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/web-security-cheat-sheet) |
+| **🤖 Claude BugHunter** | `llm` `experiment` | ![Beta](https://img.shields.io/badge/Status-Beta-yellow) | [Repo](https://github.com/npx-official/Claude-BugHunter) |
+| **🧪 Open WebUI notes** | `ai` `self-hosted` | ![Study](https://img.shields.io/badge/Status-Study-blue) | [Repo](https://github.com/npx-official/open-webui) |
 
 
 ---
