@@ -121,7 +121,20 @@ This page is my public index: what I'm learning, what I've shipped, and where to
 | **📄 Web Security Cheat Sheet** | `reference` `web` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/web-security-cheat-sheet) |
 | **🤖 Claude BugHunter** | `llm` `experiment` | ![Beta](https://img.shields.io/badge/Status-Beta-yellow) | [Repo](https://github.com/npx-official/Claude-BugHunter) |
 | **🧪 Open WebUI notes** | `ai` `self-hosted` | ![Study](https://img.shields.io/badge/Status-Study-blue) | [Repo](https://github.com/npx-official/open-webui) |
+| **🧫 Colab setup** | `tooling` `colab` | ![Active](https://img.shields.io/badge/Status-Active-6fffe0) | [Repo](https://github.com/npx-official/Colab-setup) |
 
+---
+
+## ☕ Support
+
+If a writeup, a tool or a note was useful, you can support the work — always optional.
+
+<p align="center">
+  <a href="https://ko-fi.com/nightpulsex"><img src="https://img.shields.io/badge/☕-Ko-fi-FF5E5B?style=for-the-badge"/></a>
+  <a href="https://nightpulsex.vercel.app/donate"><img src="https://img.shields.io/badge/💜-Donate-6fffe0?style=for-the-badge"/></a>
+</p>
+
+Kast tag, USDT (Solana) and BTC are on the [donate page](https://nightpulsex.vercel.app/donate). Check the asset, network and full address there before sending anything.
 
 ---
 
