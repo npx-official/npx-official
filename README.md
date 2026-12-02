@@ -55,4 +55,4 @@ Always optional: [Ko-fi](https://ko-fi.com/nightpulsex) · [Donate](https://nigh
 
 ## 🌐 Connect
 
-[Website](https://nightpulsex.vercel.app/) · [Hack The Box](https://app.hackthebox.com/users/2207141) · [TryHackMe](https://tryhackme.com/p/nightpulsex) · [LinkedIn](https://www.linkedin.com/in/youssef-boubot) · [YouTube](https://www.youtube.com/@nightpulsex1) · [Reddit](https://www.reddit.com/user/nightpuls) · [Discord](https://discord.gg/qWBSexFwmh)
+[Website](https://nightpulsex.vercel.app/)  · [YouTube](https://www.youtube.com/@nightpulsex1) · [Reddit](https://www.reddit.com/user/nightpuls) · [Discord](https://discord.gg/qWBSexFwmh)
