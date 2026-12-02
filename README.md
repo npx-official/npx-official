@@ -48,7 +48,6 @@ I'm **Youssef**, known online as **Night Pulse X**. I break things to understand
 | [Bug Bounty Learning Path](https://github.com/npx-official/Bug-Bounty-Learning-Path) | `learning` `roadmap` |
 | [Tor IP Changer](https://github.com/npx-official/Tor-IP-Changer) | `python` `tor` `cli` |
 | [Web Security Cheat Sheet](https://github.com/npx-official/web-security-cheat-sheet) | `reference` `web` |
-| [Claude BugHunter](https://github.com/npx-official/Claude-BugHunter) | `llm` `experiment` |
 
 [All repositories →](https://github.com/npx-official?tab=repositories)
 
