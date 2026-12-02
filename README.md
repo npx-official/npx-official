@@ -4,8 +4,6 @@
 
 <p align="center">
   <a href="https://nightpulsex.vercel.app/"><img src="https://img.shields.io/badge/🌐-Website-6fffe0?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-  <a href="https://app.hackthebox.com/users/2207141"><img src="https://img.shields.io/badge/🎯-HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=white"/></a>
-  <a href="https://tryhackme.com/p/nightpulsex"><img src="https://img.shields.io/badge/🛡️-TryHackMe-FF6B35?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/youssef-boubot"><img src="https://img.shields.io/badge/🔗-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.youtube.com/@nightpulsex1"><img src="https://img.shields.io/badge/▶️-YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white"/></a>
   <a href="https://discord.gg/qWBSexFwmh"><img src="https://img.shields.io/badge/💬-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
