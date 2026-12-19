@@ -1,4 +1,4 @@
-### NIGHT PULSE X
+### **NIGHT PULSE X**
 
 Offensive security researcher. Pentesting, writeups, tools & lab progress.
 
