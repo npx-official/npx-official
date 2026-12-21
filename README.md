@@ -12,4 +12,4 @@ Always optional: [Ko-fi](https://ko-fi.com/nightpulsex) · [Donate](https://nigh
 
 ## 🌐 Connect
 
-[Website](https://nightpulsex.vercel.app/) · [YouTube](https://www.youtube.com/@nightpulsex1) · [Reddit](https://www.reddit.com/user/nightpuls) · [Discord](https://discord.com/invite/7nxQHKmC8u)
+[Website](https://nightpulsex.vercel.app/)  · [Discord](https://discord.com/invite/7nxQHKmC8u)
