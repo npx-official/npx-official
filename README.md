@@ -14,8 +14,6 @@ This site is a static reference. Direct contact is open by email, and the offici
 
 **Email:** [nightpulsex.contact@gmail.com](mailto:nightpulsex.contact@gmail.com)
 
-# [Send email](mailto:nightpulsex.contact@gmail.com) 
-
 ### Official profiles & support
 
 | Profile | Link |
