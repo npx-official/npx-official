@@ -10,10 +10,6 @@
 
 ## Contact
 
-```bash
-$ ./contact --email
-```
-
 This site is a static reference. Direct contact is open by email, and the official profiles and support link below are the only public channels attached to it.
 
 **Email:** [nightpulsex.contact@gmail.com](mailto:nightpulsex.contact@gmail.com)
