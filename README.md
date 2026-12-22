@@ -6,10 +6,28 @@
 
 <p align="center"><a href="https://github.com/npx-official?tab=repositories">All repositories →</a></p>
 
-## ☕ Support
+---
 
-Always optional: [Ko-fi](https://ko-fi.com/nightpulsex) · [Donate](https://nightpulsex.vercel.app/donate) — Kast, USDT (Solana) and BTC are on the donate page.
+## Contact
 
-## 🌐 Connect
+```bash
+$ ./contact --email
+```
 
-[Website](https://nightpulsex.vercel.app/)  · [Discord](https://discord.com/invite/7nxQHKmC8u)
+This site is a static reference. Direct contact is open by email, and the official profiles and support link below are the only public channels attached to it.
+
+**Email:** [nightpulsex.contact@gmail.com](mailto:nightpulsex.contact@gmail.com)
+
+[Send email](mailto:nightpulsex.contact@gmail.com) · [Platforms](https://nightpulsex.vercel.app/platforms) · [Writeups](https://nightpulsex.vercel.app/writeups)
+
+### Official profiles & support
+
+| Profile | Link |
+| :--- | :--- |
+| GitHub | [npx-official](https://github.com/npx-official) |
+| Discord | [community server](https://discord.gg/7nxQHKmC8u) |
+| X / Twitter | [@TheNightPulseX](https://x.com/TheNightPulseX) |
+| Gmail | [nightpulsex.contact@gmail.com](mailto:nightpulsex.contact@gmail.com) |
+| Donate | [Support the lab](https://nightpulsex.vercel.app/donate) |
+
+<p align="center">Author: <strong>YOUSSEF BOUBOT | NIGHT PULSE X</strong></p>
