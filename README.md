@@ -24,4 +24,4 @@ This site is a static reference. Direct contact is open by email, and the offici
 | Gmail | [nightpulsex.contact@gmail.com](mailto:nightpulsex.contact@gmail.com) |
 | Donate | [Support the lab](https://nightpulsex.vercel.app/donate) |
 
-<p align="center">Author: <strong>YOUSSEF BOUBOT | NIGHT PULSE X</strong></p>
+<p align="center">Author: <strong>NIGHT PULSE X</strong></p>
