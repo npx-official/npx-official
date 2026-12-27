@@ -22,6 +22,6 @@ This site is a static reference. Direct contact is open by email, and the offici
 | Discord | [community server](https://discord.gg/7nxQHKmC8u) |
 | X / Twitter | [@TheNightPulseX](https://x.com/TheNightPulseX) |
 | Gmail | [nightpulsex.contact@gmail.com](mailto:nightpulsex.contact@gmail.com) |
-| Donate | [Support the lab](https://nightpulsex.vercel.app/donate) |
+| Donate | [Support ](https://nightpulsex.vercel.app/donate) |
 
 <p align="center">Author: <strong>NIGHT PULSE X</strong></p>
